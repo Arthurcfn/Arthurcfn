@@ -62,9 +62,3 @@ Com vivência na área de tecnologia iniciada aos 14 anos em suporte e infraestr
 
 ---
 
-### 📊 Estatísticas no GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Arthurcfn&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arthurcfn&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-</div>
